@@ -9,8 +9,8 @@
   <a href="https://github.com/Stertz/Ultimate_Gshop/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/Coverage-86.9%25-brightgreen?logo=dotnet" alt="Code coverage" /></a>
   <!-- COVERAGE-BADGE:END -->
   <!-- STACK-BADGES:START -->
-  <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 10.0" /></a>
-  <a href="https://avaloniaui.net/"><img src="https://img.shields.io/badge/Avalonia-12.1.5-FF6600" alt="Avalonia 12.1.5" /></a>
+  <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/.NET-11.0-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 11.0" /></a>
+  <a href="https://avaloniaui.net/"><img src="https://img.shields.io/badge/Avalonia-12.2.1-FF6600" alt="Avalonia 12.2.1" /></a>
   <!-- STACK-BADGES:END -->
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue" alt="GPLv3 license" /></a>
 </p>
