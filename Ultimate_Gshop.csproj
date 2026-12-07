@@ -12,6 +12,8 @@
 		<LangVersion>latest</LangVersion>
 		<!-- Preserve reflection bindings during the Avalonia 12 migration. -->
 		<AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+		<!-- Keep generated XAML helper names valid in Cobertura XML. -->
+		<AvaloniaXamlIlCompactHelperNames>false</AvaloniaXamlIlCompactHelperNames>
 	</PropertyGroup>
 
 	<!-- Metadados do produto / assembly -->
