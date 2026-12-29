@@ -20,7 +20,7 @@
 	<PropertyGroup>
 		<AssemblyTitle>Ultimate Gshop</AssemblyTitle>
 		<Product>Ultimate Gshop</Product>
-		<Description>Gshop Editor Tool for the Perfect World Game — supports Gshop &gt;= v1.7.4.</Description>
+		<Description>Cross-platform desktop editor for Perfect World Gshop files (gshop.data / gshopsev.data), built with .NET and Avalonia.</Description>
 		<Company>Ultimate Gshop Project</Company>
 		<!-- Autores em ordem alfabética -->
 		<Authors>João Carlos Ilha Baierle; Lucas Fernando Padilha Stertz</Authors>
@@ -36,7 +36,7 @@
 		<RepositoryUrl>https://github.com/Stertz/Ultimate_Gshop</RepositoryUrl>
 		<PackageProjectUrl>https://github.com/Stertz/Ultimate_Gshop</PackageProjectUrl>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
-		<PackageTags>PerfectWorld;Gshop;Editor;Avalonia</PackageTags>
+		<PackageTags>PerfectWorld;PerfectWorldTools;Gshop;PW;Editor;Desktop;CrossPlatform;DotNet;CSharp;Avalonia;GameTools</PackageTags>
 
 		<!-- Ícone do executável -->
 		<ApplicationIcon>Resources\icon_gshop.ico</ApplicationIcon>
